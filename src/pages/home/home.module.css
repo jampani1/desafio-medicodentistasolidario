@@ -1,0 +1,61 @@
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 6rem;
+  gap: 3rem;
+}
+.section .conteudo {
+  max-width: 480px;
+}
+.section .conteudo h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 1.5rem 0;
+  color: #000;
+}
+.section .conteudo p {
+  font-size: 1.125rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+.section .conteudo .buttons {
+  display: flex;
+  gap: 2rem;
+}
+.section .conteudo .buttons .btnUm {
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  background: #00745A;
+  color: #fff;
+}
+.section .conteudo .buttons .btnUm:hover {
+  background-color: #02634c;
+}
+.section .conteudo .buttons .btnDois {
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  border: 2px solid #00745A;
+  color: #00745A;
+}
+
+.sectionMissao {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 6rem;
+  background-color: #00745A;
+}
+.sectionMissao h2 {
+  color: #fff;
+}
+.sectionMissao p {
+  color: #fff;
+}/*# sourceMappingURL=home.module.css.map */

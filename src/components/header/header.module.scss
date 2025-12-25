@@ -1,0 +1,89 @@
+$primary-color: #00745A;
+$text-dark: #000;
+$bg-white: #fff;
+$border-light: #c7c7c7;
+
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-xl: 3rem;
+$spacing-md: 1.5rem;
+
+$radius-sm: 8px;
+
+$mobile: 768px;
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-sm $spacing-xl;
+    border-bottom: 2px solid $border-light;
+
+    .BoxLogo {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+
+        a {
+            text-decoration: none;
+            color: $text-dark;
+            font-size: $font-size-base;
+            font-weight: 600;
+        }
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+
+        a {
+            text-decoration: none;
+            color: $text-dark;
+
+            &:nth-child(2) {
+                background-color: $primary-color;
+                color: $bg-white;
+                padding: 0.6rem 1.3rem;
+                border-radius: $radius-sm;
+                font-weight: 600;
+            }
+        }
+    }
+}
+
+// Responsividade Mobile
+@media (max-width: $mobile) {
+    .header {
+        padding: $spacing-sm $spacing-md;
+
+        .BoxLogo {
+            gap: 0.4rem;
+
+            img {
+                width: 24px;
+                height: 24px;
+            }
+
+            a {
+                font-size: $font-size-sm;
+            }
+        }
+
+        nav {
+            gap: $spacing-sm;
+
+            a {
+                font-size: $font-size-sm;
+
+                &:nth-child(2) {
+                    padding: $spacing-xs $spacing-sm;
+                }
+            }
+        }
+    }
+}

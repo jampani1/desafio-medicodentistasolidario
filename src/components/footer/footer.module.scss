@@ -1,0 +1,94 @@
+$bg-dark: #1a1a1a;
+$bg-white: #fff;
+$text-light: #ccc;
+$text-muted: #888;
+$border-dark: #333;
+
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-2xl: 4rem;
+$spacing-3xl: 6rem;
+
+$mobile: 768px;
+
+.footer {
+    background-color: $bg-dark;
+    padding: $spacing-2xl $spacing-3xl;
+    color: $bg-white;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: $spacing-lg;
+}
+
+.coluna {
+    flex: 1;
+
+    h4 {
+        font-size: $font-size-base;
+        font-weight: 700;
+        margin-bottom: $spacing-sm;
+    }
+
+    p {
+        font-size: $font-size-sm;
+        color: $text-light;
+        margin-bottom: $spacing-xs;
+    }
+}
+
+.logoBox {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+    margin-bottom: $spacing-sm;
+
+    img {
+        width: 30px;
+        height: 30px;
+    }
+
+    span {
+        font-weight: 600;
+        color: $bg-white;
+    }
+}
+
+.copyright {
+    text-align: center;
+    margin-top: $spacing-lg;
+    padding-top: $spacing-lg;
+    border-top: 1px solid $border-dark;
+    font-size: $font-size-xs;
+    color: $text-muted;
+}
+
+// Responsividade Mobile
+@media (max-width: $mobile) {
+    .footer {
+        padding: $spacing-lg $spacing-md;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: $spacing-lg;
+        text-align: center;
+    }
+
+    .logoBox {
+        justify-content: center;
+    }
+
+    .copyright {
+        margin-top: $spacing-md;
+        padding-top: $spacing-md;
+    }
+}

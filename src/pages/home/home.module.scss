@@ -1,0 +1,257 @@
+$primary-color: #00745A;
+$primary-dark: #02634c;
+$text-dark: #000;
+$text-medium: #444;
+$bg-white: #fff;
+
+$font-size-base: 1rem;
+$font-size-lg: 1.125rem;
+$font-size-xl: 1.25rem;
+$font-size-3xl: 2rem;
+$font-size-4xl: 2.5rem;
+$font-size-5xl: 3rem;
+
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+$spacing-2xl: 4rem;
+$spacing-3xl: 6rem;
+
+$radius-sm: 8px;
+$radius-md: 14px;
+
+$mobile: 768px;
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-2xl $spacing-3xl;
+    gap: $spacing-xl;
+
+    .conteudo {
+        max-width: 480px;
+
+        h1 {
+            font-size: $font-size-5xl;
+            font-weight: 700;
+            line-height: 1.1;
+            margin: $spacing-md 0;
+            color: $text-dark;
+        }
+
+        p {
+            font-size: $font-size-lg;
+            color: $text-medium;
+            line-height: 1.6;
+            margin-bottom: $spacing-lg;
+        }
+
+        .buttons {
+            display: flex;
+            gap: $spacing-lg;
+
+            .btnUm {
+                padding: 12px 24px;
+                border-radius: $radius-sm;
+                text-decoration: none;
+                font-weight: 500;
+                font-size: $font-size-base;
+                background: $primary-color;
+                color: $bg-white;
+
+                &:hover {
+                    background-color: $primary-dark;
+                }
+            }
+
+            .btnDois {
+                padding: 12px 24px;
+                border-radius: $radius-sm;
+                text-decoration: none;
+                font-weight: 500;
+                font-size: $font-size-base;
+                border: 2px solid $primary-color;
+                color: $primary-color;
+            }
+        }
+    }
+}
+
+.sectionMissao {
+    display: flex;
+    justify-content: space-between;
+    padding: $spacing-2xl $spacing-3xl;
+    background-color: $primary-color;
+    flex-direction: column;
+    align-items: flex-start;
+
+    h2 {
+        color: $bg-white;
+        font-size: $font-size-5xl;
+        margin-bottom: $spacing-xs;
+    }
+
+    p {
+        color: $bg-white;
+    }
+
+    .boxCards {
+        display: flex;
+        gap: 30px;
+        margin-top: $spacing-lg;
+        width: 100%;
+
+        article {
+            border: 1px solid $bg-white;
+            border-radius: $radius-md;
+            padding: 50px 30px;
+            text-align: center;
+            flex: 1;
+
+            h3 {
+                font-size: $font-size-xl;
+                color: $bg-white;
+                font-weight: 700;
+                margin-bottom: $spacing-xs;
+            }
+        }
+    }
+}
+
+.sectionImpacto {
+    display: flex;
+    justify-content: space-between;
+    padding: $spacing-2xl $spacing-3xl;
+    background-color: $bg-white;
+    flex-direction: column;
+    align-items: flex-start;
+
+    h2 {
+        color: $text-dark;
+        font-size: $font-size-5xl;
+        margin-bottom: $spacing-xs;
+    }
+
+    p {
+        color: $text-dark;
+    }
+
+    .boxCards2 {
+        display: flex;
+        gap: 30px;
+        margin-top: $spacing-lg;
+        width: 100%;
+
+        article {
+            border: 1px solid $primary-color;
+            border-radius: $radius-md;
+            padding: 40px 30px;
+            text-align: center;
+            flex: 1;
+
+            h3 {
+                font-size: $font-size-4xl;
+                color: $primary-color;
+                font-weight: 700;
+                margin-bottom: $spacing-xs;
+            }
+
+            p {
+                color: $text-dark;
+            }
+        }
+    }
+}
+
+// Responsividade Mobile
+@media (max-width: $mobile) {
+    .section {
+        flex-direction: column;
+        padding: $spacing-lg $spacing-md;
+        text-align: center;
+
+        .conteudo {
+            max-width: 100%;
+
+            h1 {
+                font-size: $font-size-3xl;
+            }
+
+            p {
+                font-size: $font-size-base;
+            }
+
+            .buttons {
+                flex-direction: column;
+                gap: $spacing-sm;
+                align-items: center;
+            }
+        }
+
+        .doutorImgBox {
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    .sectionMissao {
+        padding: $spacing-lg $spacing-md;
+        align-items: center;
+
+        h2 {
+            font-size: $font-size-3xl;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .boxCards {
+            flex-direction: column;
+            gap: $spacing-sm;
+            align-items: center;
+
+            article {
+                padding: $spacing-lg $spacing-md;
+                max-width: 280px;
+                width: 100%;
+            }
+        }
+    }
+
+    .sectionImpacto {
+        padding: $spacing-lg $spacing-md;
+        align-items: center;
+
+        h2 {
+            font-size: $font-size-3xl;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .boxCards2 {
+            flex-direction: column;
+            gap: $spacing-sm;
+            align-items: center;
+
+            article {
+                padding: $spacing-lg $spacing-md;
+                max-width: 280px;
+                width: 100%;
+
+                h3 {
+                    font-size: $font-size-3xl;
+                }
+            }
+        }
+    }
+}

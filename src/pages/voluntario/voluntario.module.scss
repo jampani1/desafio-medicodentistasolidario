@@ -1,0 +1,244 @@
+$primary-color: #00745A;
+$primary-dark: #02634c;
+$text-dark: #000;
+$text-light: #666;
+$text-muted: #999;
+$bg-white: #fff;
+$bg-gray: #f5f5f5;
+$border-light: #ccc;
+
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-xl: 1.25rem;
+$font-size-lg: 1.125rem;
+$font-size-3xl: 2rem;
+$font-size-5xl: 3rem;
+
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 2.5rem;
+$spacing-2xl: 4rem;
+$spacing-3xl: 6rem;
+
+$radius-sm: 8px;
+$radius-md: 14px;
+
+$mobile: 768px;
+
+.main {
+    padding: 0;
+}
+
+.header {
+    background-color: $bg-white;
+    padding: $spacing-2xl $spacing-3xl $spacing-lg;
+    text-align: center;
+
+    h1 {
+        color: $text-dark;
+        font-size: $font-size-5xl;
+        font-weight: 700;
+        margin-bottom: $spacing-xs;
+    }
+
+    p {
+        color: $text-light;
+        font-size: $font-size-lg;
+    }
+}
+
+.beneficios {
+    display: flex;
+    justify-content: center;
+    gap: $spacing-lg;
+    padding: $spacing-sm $spacing-3xl 3rem;
+    background-color: $bg-white;
+
+    article {
+        flex: 1;
+        text-align: center;
+        padding: $spacing-lg;
+        border: 1px solid $primary-color;
+        border-radius: $radius-md;
+        background-color: $bg-white;
+
+        h3 {
+            color: $text-dark;
+            font-size: $font-size-xl;
+            font-weight: 700;
+            margin-bottom: $spacing-xs;
+        }
+
+        p {
+            color: $text-light;
+            font-size: $font-size-sm;
+        }
+    }
+}
+
+.formulario {
+    background-color: $primary-color;
+    padding: $spacing-2xl $spacing-3xl;
+    display: flex;
+    justify-content: center;
+
+    form {
+        background-color: $bg-gray;
+        padding: $spacing-xl;
+        border-radius: $radius-md;
+        width: 100%;
+        max-width: 1266px;
+
+        h2 {
+            font-size: $font-size-xl;
+            font-weight: 700;
+            margin-bottom: $spacing-md;
+            color: $text-dark;
+        }
+    }
+
+    .sucesso {
+        background-color: $bg-gray;
+        padding: $spacing-2xl $spacing-xl;
+        border-radius: $radius-md;
+        width: 100%;
+        max-width: 1266px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 400px;
+
+        img {
+            width: 80px;
+            margin-bottom: $spacing-md;
+        }
+
+        p {
+            color: #333;
+            font-size: $font-size-base;
+            text-align: center;
+            max-width: 400px;
+        }
+    }
+}
+
+.dadosPessoais {
+    margin-bottom: $spacing-lg;
+
+    h4 {
+        font-size: $font-size-base;
+        font-weight: 600;
+        margin-bottom: $spacing-sm;
+        color: $text-dark;
+    }
+}
+
+.inputGroup {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-sm;
+}
+
+input, textarea {
+    width: 100%;
+    padding: $spacing-sm;
+    border: 1px solid $border-light;
+    border-radius: $radius-sm;
+    font-size: $font-size-base;
+    font-family: inherit;
+
+    &::placeholder {
+        color: $text-muted;
+    }
+}
+
+textarea {
+    resize: vertical;
+}
+
+.mensagemBox {
+    margin-bottom: $spacing-sm;
+
+    h4 {
+        font-size: $font-size-base;
+        font-weight: 600;
+        margin-bottom: $spacing-sm;
+        color: $text-dark;
+    }
+}
+
+.aviso {
+    text-align: center;
+    color: $text-light;
+    font-size: $font-size-sm;
+    margin: $spacing-md 0;
+}
+
+.btnEnviar {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+    padding: $spacing-sm $spacing-lg;
+    background-color: $primary-color;
+    color: $bg-white;
+    border: none;
+    border-radius: $radius-sm;
+    font-size: $font-size-base;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+        background-color: $primary-dark;
+    }
+}
+
+// Responsividade Mobile
+@media (max-width: $mobile) {
+    .header {
+        padding: $spacing-lg $spacing-md $spacing-sm;
+
+        h1 {
+            font-size: $font-size-3xl;
+        }
+
+        p {
+            font-size: $font-size-base;
+        }
+    }
+
+    .beneficios {
+        flex-direction: column;
+        padding: $spacing-sm $spacing-md $spacing-lg;
+        gap: $spacing-sm;
+
+        article {
+            padding: $spacing-md;
+        }
+    }
+
+    .formulario {
+        padding: $spacing-lg $spacing-md;
+
+        form {
+            padding: $spacing-md;
+        }
+
+        .sucesso {
+            padding: 3rem $spacing-md;
+            min-height: 300px;
+
+            img {
+                width: 60px;
+            }
+        }
+    }
+
+    .inputGroup {
+        flex-direction: column;
+        gap: $spacing-sm;
+    }
+}

@@ -1,6 +1,4 @@
 
-**Médico Dentista Solidário:**
-```md
 # Médico Dentista Solidário
 
 Desafio Frontend | Escola Vai na Web

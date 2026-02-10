@@ -1,5 +1,5 @@
 
-# Médico Dentista Solidário
+# Médicos e Dentistas Solidários
 
 Desafio Frontend | Escola Vai na Web
 
